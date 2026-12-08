@@ -1,0 +1,40 @@
+{
+  "commit": "ac8aaa860692715040d17f25ebd1110fd06f1f13",
+  "dependencies": {},
+  "dirty": false,
+  "entries": {
+    "rgb": {
+      "api": {
+        "entry": -1,
+        "functions": 3,
+        "modules": [
+          {
+            "exports": [
+              {
+                "name": "rgb",
+                "type": "(arg0: number, arg1: number, arg2: number) => string"
+              }
+            ],
+            "id": "rgb.ts"
+          }
+        ],
+        "services": [],
+        "view": -1
+      },
+      "file": "rgb.zx",
+      "interface": "rgb.zx.d.ts",
+      "interface_sha256": "bc21c0acb2e4c2ea00998e50e2efeaa9be4eb573b8006e1a1d5a8aa4c0cd9797",
+      "kind": "library",
+      "sha256": "caf672da3d4a52c187456d990b1fe144b0c461abaced62dfbe44ef4a4e66c286",
+      "source": "rgb.ts"
+    }
+  },
+  "format": 1,
+  "name": "ziran/color",
+  "toolchain": {
+    "commit": "729d38c37d32d2508a46aa01551d04629ce0c31f",
+    "compiler_sha256": "9e5a987985393a644c3b7581817c11b4aa3708e283c6c0fe6d95170ae169230a",
+    "repository": "ziran/tao",
+    "ziran_sha256": "840363c61122ea2f83415205eb6d8d645bb4adc4c9b4e738528b6a0136156308"
+  }
+}
