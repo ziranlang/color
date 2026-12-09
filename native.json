@@ -1,0 +1,4 @@
+{
+  "register": "zx_color_register",
+  "sources": ["native.c"]
+}
