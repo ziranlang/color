@@ -7,5 +7,8 @@
       "source": "rgb.ts",
       "kind": "library"
     }
+  },
+  "hosts": {
+    "include": ["ziran_color.h"]
   }
 }
