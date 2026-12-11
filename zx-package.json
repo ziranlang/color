@@ -7,8 +7,5 @@
       "source": "rgb.ts",
       "kind": "library"
     }
-  },
-  "hosts": {
-    "native": "native.json"
   }
 }
