@@ -1,6 +1,7 @@
 {
   "format": 1,
   "name": "ziran/color",
+  "license": "BSD-3-Clause",
   "description": "Make CSS colors from red, green and blue values.",
   "entries": {
     "rgb": {
@@ -10,5 +11,6 @@
   },
   "hosts": {
     "include": ["ziran_color.h"]
-  }
+  },
+  "assets": ["LICENSE"]
 }
