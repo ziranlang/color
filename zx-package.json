@@ -1,5 +1,6 @@
 {
   "format": 1,
+  "imageFormat": "ZX01",
   "name": "ziran/color",
   "license": "BSD-3-Clause",
   "description": "Make CSS colors from red, green and blue values.",
