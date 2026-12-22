@@ -74,7 +74,9 @@ static inline int zx_color_convert(int mode, const double c[3], double result[3]
     y = zx_color_clamp(a - 0.27478764629897834 * b - 0.6356910791873801 * d);
     z = zx_color_clamp(a - 1.1085450346420322 * b + 1.7090069284064666 * d);
   } else if (mode == ZX_RGB_TO_HLS || mode == ZX_RGB_TO_HSV) {
-    double high = fmax(a, fmax(b, d)), low = fmin(a, fmin(b, d));
+    double high = b > a ? b : a, low = b < a ? b : a;
+    high = d > high ? d : high;
+    low = d < low ? d : low;
     double range = high - low;
     y = mode == ZX_RGB_TO_HLS ? (high + low) / 2 : high;
     x = z = 0;
