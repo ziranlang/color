@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Resolve CSS and desktop color names, including numbered X11 shades.
+
 - Compare RGB channels directly when converting to HLS and HSV, as Python orders NaN.
 
 - Share RGB, YIQ, HLS and HSV conversions through the C99 color header.
